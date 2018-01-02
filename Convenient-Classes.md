@@ -9,3 +9,4 @@ Below is a list of current convenient classes and their functions:
 * no-mar - Removes all margins of the element (margin:0)
 * right-float - Floats the element to the right (float:right)
 * center - Centers a non-text component
+* promo - Makes a video responsive.
