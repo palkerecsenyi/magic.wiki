@@ -2,5 +2,7 @@
 ### Structure
 * [Grid](https://github.com/palkerecsenyi/magiclib/wiki/Grid)
 * [Convenient Classes](https://github.com/palkerecsenyi/magiclib/wiki/Convenient-Classes)
+* [Text](https://github.com/palkerecsenyi/magiclib/wiki/Text)
 ### Components
+* [Button](https://github.com/palkerecsenyi/magiclib/wiki/Button)
 * [Box](https://github.com/palkerecsenyi/magiclib/wiki/Box)
