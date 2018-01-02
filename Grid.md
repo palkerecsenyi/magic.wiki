@@ -52,4 +52,4 @@ The `col` class name can't use decimal points. Only whole numbers 1-12.
 Pages do not actually have to use evenly spaced columns. Any variance of columns works as long as the number following `col` adds up to 12.
 
 ## Next
-Box container
+[Box](https://github.com/palkerecsenyi/magiclib/wiki/Box)
