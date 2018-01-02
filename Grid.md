@@ -22,17 +22,17 @@ All columns are contained inside rows, which (typically), are contained inside c
 ~~~~
 A row, by default, will have no visual implications, but are required for the functionality of columns.
 ### Columns
-A `column` is a vertical group of elements, of which twelve are contained in a `row`. Each column in Magic is defined with the class `colX`, where X is the number of vertical spaces the column should occupy within the row. To continue our example:
+A `column` is a vertical group of elements, of which twelve are contained in a `row`. Each column in Magic is defined with the classes `col colX`, where X is the number of vertical spaces the column should occupy within the row. To continue our example:
 ~~~~
 <div class="container">
   <div class="row">
-    <div class="col4">
+    <div class="col col4">
       contents...
     </div>
-    <div class="col4">
+    <div class="col col4">
       contents...
     </div>
-    <div class="col4">
+    <div class="col col4">
       contents...
     </div>
   </div>
