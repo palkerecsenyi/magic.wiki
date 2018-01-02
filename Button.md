@@ -1,5 +1,6 @@
 # Introduction
 A very key component of a dynamic website is an intuitive and smart button. A typical button in Magic appears like this: 
+
 ![Magic Button](https://image.ibb.co/bV0nxG/image.png)
 # Adding buttons
 Adding a button is simple:
