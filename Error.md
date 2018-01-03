@@ -13,6 +13,6 @@ or to indicate success:
   content...
 </div>
 ~~~~
-[Demo](https://palkerecsenyi.github.io/magiclib/demos/demo4.html)
+[Demo](https://palkerecsenyi.github.io/magic/demos/demo4.html)
 
 In the future, many more colors and states may be implemented, as well as a way to make errors dismissable.
