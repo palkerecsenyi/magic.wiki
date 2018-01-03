@@ -38,7 +38,7 @@ A `column` is a vertical group of elements, of which twelve are contained in a `
   </div>
 </div>
 ~~~~
-[Demo](https://palkerecsenyi.github.io/magiclib/demos/demo1.html)
+[Demo](https://palkerecsenyi.github.io/magic/demos/demo1.html)
 
 This would build three equally spaced columns within a row, each occupying 33.3333% of the row. Each div has the class `col4`, as three `col4`s add up to 12, which is a row. Many numbers are factors of 12, which is why it is the optimal number in this case. It can accomodate setups of:
 * One full-width column
