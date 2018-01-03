@@ -7,7 +7,7 @@ To use a box, add the following code, preferably outside of any rows (although t
   contents...
 </div>
 ~~~~
-[Demo](https://palkerecsenyi.github.io/magiclib/demos/demo2.html)
+[Demo](https://palkerecsenyi.github.io/magic/demos/demo2.html)
 
 That's it. Boxes can contain any other tags and will resize accordingly.
 ### Intended usage
