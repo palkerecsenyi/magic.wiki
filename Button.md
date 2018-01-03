@@ -13,7 +13,7 @@ If you have imported standard.js (and jQuery), you can also add a link to the bu
 ~~~~
 The button will then behave as a regular link and take the user to the page on clicking it. As with `a` tags, the link can be relative (e.g. data-link="html/index.html").
 
-[Demo](https://palkerecsenyi.github.io/magiclib/demos/demo3.html)
+[Demo](https://palkerecsenyi.github.io/magic/demos/demo3.html)
 
 The same styling (except data-link) is applied to `<input type="submit">`
 That's it.
