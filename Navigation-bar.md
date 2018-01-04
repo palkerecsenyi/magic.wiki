@@ -11,6 +11,7 @@ Unlike many other libraries, Magic will automatically begin styling any `nav` ta
 ~~~~
 This will start a navbar. A navbar in Magic consists of two key parts: an icon placed on the left and menu items placed on the right. On tablets and below, these will stack on top of each other.
 ### Icon
+##### Vector icon
 Firstly, let's add an icon (with the class `nav-brand`). Magic prefers you to use a Scalable Vector Graphic (SVG) file in your navigation bar, as it will automatically adapt to the correct size and change to match the colour. To add an icon:
 ~~~~
 <nav>
@@ -19,6 +20,16 @@ Firstly, let's add an icon (with the class `nav-brand`). Magic prefers you to us
       ...
     </svg>
   </a>
+</nav>
+~~~~
+##### Text icon
+You can also use plain text in place of your icon:
+~~~~
+<nav>
+  <a class="nav-brand-text">
+    Brand
+  </a>
+  ...
 </nav>
 ~~~~
 ### Menu items
