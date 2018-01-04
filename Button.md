@@ -18,7 +18,7 @@ The button will then behave as a regular link and take the user to the page on c
 The same styling (except data-link) is applied to `<input type="submit">`
 # Button colours
 Buttons can also be changed to have different colours with different class names:
-* btn btn-default - default blue button
-* btn btn-red - red button
-* btn btn-yellow
-* btn btn-green
+* `btn btn-default` - default blue button
+* `btn btn-red` - red button
+* `btn btn-yellow`
+* `btn btn-green`
