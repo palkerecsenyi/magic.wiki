@@ -7,4 +7,5 @@
 * [Button](https://github.com/palkerecsenyi/magiclib/wiki/Button)
 * [Box](https://github.com/palkerecsenyi/magiclib/wiki/Box)
 * [Error](https://github.com/palkerecsenyi/magiclib/wiki/Error)
+* [Navigation bar](https://github.com/palkerecsenyi/magic/wiki/Navigation-bar)
 ### [Website based on Magic](http://cdbeta.hma-uk.org/)
