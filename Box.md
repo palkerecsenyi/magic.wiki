@@ -8,7 +8,13 @@ To use a box, add the following code, preferably outside of any rows (although t
 </div>
 ~~~~
 [Demo](https://palkerecsenyi.github.io/magic/demos/demo2.html)
-
+### Fluid box
+Boxes can also be made 'fluid' (fill the whole area of their container) by adding the class `box-fluid`:
+~~~~
+<div class="box box-fluid">
+  contents...
+</div>
+~~~~
 That's it. Boxes can contain any other tags and will resize accordingly.
 ### Intended usage
 Boxes can be effectively applied to several pages in a variety of ways, although their intended usage is, for example, a login box on a login page.
