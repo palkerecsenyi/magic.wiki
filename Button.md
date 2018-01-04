@@ -5,17 +5,20 @@ A very key component of a dynamic website is an intuitive and smart button. A ty
 # Adding buttons
 Adding a button is simple:
 ~~~~
-<button class="btn">Text</button>
+<button class="btn btn-default">Text</button>
 ~~~~
 If you have imported standard.js (and jQuery), you can also add a link to the button using the data-link tag:
 ~~~~
-<button class="btn" data-link="https://www.google.com">Text</button>
+<button class="btn btn-default" data-link="https://www.google.com">Text</button>
 ~~~~
 The button will then behave as a regular link and take the user to the page on clicking it. As with `a` tags, the link can be relative (e.g. data-link="html/index.html").
 
 [Demo](https://palkerecsenyi.github.io/magic/demos/demo3.html)
 
 The same styling (except data-link) is applied to `<input type="submit">`
-That's it.
-# Future Implementations
-In the future, buttons will receive a multitude of customisable colours and features.
+# Button colours
+Buttons can also be changed to have different colours with different class names:
+* btn btn-default - default blue button
+* btn btn-red - red button
+* btn btn-yellow
+* btn btn-green
